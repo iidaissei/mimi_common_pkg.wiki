@@ -3,7 +3,7 @@
 
 ## Table of contents
 1. [action](https://github.com/iidaissei/mimi_common_pkg/wiki/action)
-2. [action_server]()
+2. [action_server](https://github.com/iidaissei/mimi_common_pkg/wiki/action_server)
 3. [config]()
 4. [launch]()
 5. [scripts]()
