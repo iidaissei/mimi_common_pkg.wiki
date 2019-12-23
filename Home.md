@@ -6,5 +6,5 @@
 2. [action_server](https://github.com/iidaissei/mimi_common_pkg/wiki/action_server)
 3. [config]()
 4. [launch]()
-5. [scripts]()
+5. [scripts](https://github.com/iidaissei/mimi_common_pkg/wiki/scripts)
 6. [srv](https://github.com/iidaissei/mimi_common_pkg/wiki/srv)
