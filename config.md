@@ -1,5 +1,5 @@
 ## Overview
-configには、うんちパラメータの値を保存したyamlファイルを保存しています。<br>
+configには、パラメータの値を保存したyamlファイルを保存しています。<br>
 各ファイルの説明を以下に記します。
 
 ### ・location_dict.yaml
