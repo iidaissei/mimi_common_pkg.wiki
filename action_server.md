@@ -18,12 +18,17 @@ enter_the_roomは、ドアオープンスタート処理を纏めたアクショ
 
 前進する距離は、開く前のドアとの距離＋goalで送られてきた距離となっています。
 
-アクションメッセージの仕様は以下の通りです。
-
 |種類|型|名前|
 |:-:|:-:|:-:|
 |goal|float32|data|
 |result|bool|data|
-|feedback|string|data|
+|feedback|int8|state|
 
 ## localize_object
+localize_objectは、物体を検出するためのアクションサーバーです。具体的には、回転しながら物体を探索して、検出したら回転をとめるといった仕様です。
+
+|種類|型|名前|
+|:-:|:-:|:-:|
+|goal|string|data|
+|result|bool|data|
+|feedback|string|data|
