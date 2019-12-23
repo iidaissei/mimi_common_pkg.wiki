@@ -7,4 +7,4 @@
 3. [config]()
 4. [launch]()
 5. [scripts]()
-6. [srv]()
+6. [srv](https://github.com/iidaissei/mimi_common_pkg/wiki/srv)
